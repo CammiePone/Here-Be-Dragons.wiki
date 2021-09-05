@@ -12,3 +12,4 @@ Within the pages of The Book of Dragons lies every known detail about every drag
 * Speedy No-Fly Dragon (fast as fuck boiiiii. but no fly ;-;)
 * Swimmy Dragon (he swim fast and has a big mouth to succ you in if you're in the water)
 * Poison Dragon (spits poison, as well as causes it when he bites or slashes you)
+* Sandshark Dragon (swims in sand and will drag you down into it to kill you)
