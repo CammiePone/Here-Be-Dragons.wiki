@@ -6,7 +6,7 @@ Within the pages of The Book of Dragons lies every known detail about every drag
 * Firescale (he breathe fire and do a bite)
 * Mimicrail (can mimic other dragon's abilities and go shimmery invisible)
 * Tunnelwyrm (can dig underground, has strong bite, and flings rocks with his tail)
-* Storm Dragon (migratory and only shows up near mountains in storms. Absorbs lightning and shoots it right back out)
+* Thunderquill (migratory and only shows up near mountains in storms. Absorbs lightning and shoots it right back out)
 * Screek (has a very loud voice)
 * Ironfang (has a really strong bite and claws, doesn't have a breath attack)
 * Speedy No-Fly Dragon (fast as fuck boiiiii. but no fly ;-;)
