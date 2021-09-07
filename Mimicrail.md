@@ -1,6 +1,14 @@
 ## Preferred Environment
 
+---
+
 ## Physiology
+
 ### Class
+Pygmy Class Dragon
 ### Breath Attack
+Mimics other dragons' Breath Attacks
 ### Special Abilities
+Able to turn mostly invisible at will, only noticeable by a faint shimmer.
+
+---
