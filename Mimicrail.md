@@ -1,11 +1,3 @@
-<style>
-h1 {
-  border: 5px solid red;
-}
-</style>
-
-# Beep
-
 ## Preferred Environment
 
 ---
