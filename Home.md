@@ -16,33 +16,33 @@ Within the pages of The Dracompendium lies every known detail about every dragon
   * Dragons in this class include Abyssalmaws.
 
 ## List of Dragons (names are WIP)
-* **Firescale**
-  * The figurehead of Dragonkind, Firescales are versatile in most situations due to their generalist physiology.
-  * They are able to produce extremely hot acetylene-based flames from the back of its throat.
 * **Mimicrail**
   * Very difficult to spot and capture due to their ability to go transparent at will.
   * They are able to recreate other dragons' breath attacks, making them very dangerous.
-* **Tunnelwyrm**
-  * Being cave-dwellers, their scales are pale and photosensitive, but despite this they are immune to even the scorching heat of Lava.
-  * They lack a breath attack, and instead use their incredibly powerful tails to dislodge and launch rocks at anything that threatens them.
+* **Blurfang**
+  * Despite being flightless, they are very formidable due to their speed, pack hunting strategy, and rushdown tactics.
+  * They live in wide open environments, and hunt using their very sharp claws and teeth.
+* **Sandshark Dragon**
+  * Ambush predators that drag their prey under the sand to suffocate it, allowing them to take down larger targets.
+  * They are capable of flight, but only for short periods of time due to their small wings.
+* **Firescale**
+  * The figurehead of Dragonkind, Firescales are versatile in most situations due to their generalist physiology.
+  * They are able to produce extremely hot acetylene-based flames from the back of its throat.
 * **Thunderquill**
   * Migratory beasts that travel with storms, ensuring they always have lightning charges stored in their spines.
   * Their eggs require lightning to strike them in order to hatch, staying only as long as the storm stays.
 * **Screek**
   * Territorial mountain-dwellers who blend in with the snow, looking for an unsuspecting meal.
   * Uses their screech to disorient their prey when they get close to a cliff, but will bite prey if there isn't a cliff.
-* **Ironfang**
-  * They live around the base of mountains, away from Screeks that may otherwise attack them.
-  * They boast the strongest bite of any dragon, able to bite clean-through stone and iron.
-* **Blurfang**
-  * Despite being flightless, they are very formidable due to their speed, pack hunting strategy, and rushdown tactics.
-  * They live in wide open environments, and hunt using their very sharp claws and teeth.
-* **Abyssalmaw**
-  * Apex predators native to deep oceans, these leviathans are large enough to swallow most creatures whole.
-  * Their maws are lined with dozens of teeth which they use to grind up their prey.
 * **Poison Dragon**
   * They hunt entire herds at a time, using their venom-laced saliva to take down multiple prey at once.
   * The venom they produce is highly corrosive, and incredibly deadly if taken in too high a dose.
-* **Sandshark Dragon**
-  * Ambush predators that drag their prey under the sand to suffocate it, allowing them to take down larger targets.
-  * They are capable of flight, but only for short periods of time due to their small wings.
+* **Tunnelwyrm**
+  * Being cave-dwellers, their scales are pale and photosensitive, but despite this they are immune to even the scorching heat of Lava.
+  * They lack a breath attack, and instead use their incredibly powerful tails to dislodge and launch rocks at anything that threatens them.
+* **Ironfang**
+  * They live around the base of mountains, away from Screeks that may otherwise attack them.
+  * They boast the strongest bite of any dragon, able to bite clean-through stone and iron.
+* **Abyssalmaw**
+  * Apex predators native to deep oceans, these leviathans are large enough to swallow most creatures whole.
+  * Their maws are lined with dozens of teeth which they use to grind up their prey.
