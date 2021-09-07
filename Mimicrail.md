@@ -14,5 +14,8 @@ Able to turn mostly invisible at will, only noticeable by a faint shimmer.
 ---
 
 ## Behaviour
+### Mating
+### Hunting
+### Parental
 
 ---
