@@ -1,6 +1,5 @@
-## Welcome to The Book of Dragons!
-
-Within the pages of The Book of Dragons lies every known detail about every dragon you may come across in your travels; their weaknesses, their abilities, their behaviour, and even their mating rituals.
+## Welcome to The Dracompendium!
+Within the pages of The Dracompendium lies every known detail about every dragon you may come across in your travels; their weaknesses, their abilities, their behaviour, and even their mating rituals.
 
 ## Dragon Classes
 * **Pygmy**
