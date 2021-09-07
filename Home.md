@@ -38,8 +38,8 @@ Within the pages of The Dracompendium lies every known detail about every dragon
   * They hunt entire herds at a time, using their venom-laced saliva to take down multiple prey at once.
   * The venom they produce is highly corrosive, and incredibly deadly if taken in too high a dose.
 * **Tunnelwyrm**
-  * Being cave-dwellers, their scales are pale and photosensitive, but despite this they are immune to even the scorching heat of Lava.
-  * They lack a breath attack, and instead use their incredibly powerful tails to dislodge and launch rocks at anything that threatens them.
+  * Being cave-dwellers, their scales are pale and photosensitive, and are immune to even the heat of lava.
+  * They lack a breath attack, and instead use their incredibly powerful tails to dislodge and fling rocks with high precision.
 * **Ironfang**
   * They live around the base of mountains, away from Screeks that may otherwise attack them.
   * They boast the strongest bite of any dragon, able to bite clean-through stone and iron.
