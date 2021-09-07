@@ -13,7 +13,7 @@ Within the pages of The Dracompendium lies every known detail about every dragon
   * Dragons in this class include Tunnelwyrms and Ironfangs.
 * **Behemoth**
   * The largest of dragons, they are too large to fly, and there is only one dragon known to be in this class.
-  * Dragons in this class include Swimmy Dragons.
+  * Dragons in this class include Abyssalmaws.
 
 ## List of Dragons (names are WIP)
 * **Firescale**
@@ -35,7 +35,7 @@ Within the pages of The Dracompendium lies every known detail about every dragon
   * They boast the strongest bite of any dragon, able to bite clean-through stone and iron.
 * **Blurfang**
   * (fast as fuck boiiiii. but no fly ;-;)
-* **Swimmy Dragon**
+* **Abyssalmaw**
   * Apex predators native to deep oceans, these leviathans are large enough to swallow most creatures whole.
   * Their maws are lined with dozens of teeth which they use to grind up their prey.
 * **Poison Dragon**
