@@ -1,6 +1,8 @@
 ## Welcome to The Dracompendium!
 Within the pages of The Dracompendium lies every known detail about every dragon you may come across in your travels; their weaknesses, their abilities, their behaviour, and even their mating rituals.
 
+---
+
 ## Dragon Classes
 * **Pygmy**
   * The smallest of dragons, these guys are too small to carry a human in flight, even at the final growth stage.
@@ -14,6 +16,8 @@ Within the pages of The Dracompendium lies every known detail about every dragon
 * **Behemoth**
   * The largest of dragons, they are too large to fly, and there is only one dragon known to be in this class.
   * Dragons in this class include Abyssalmaws.
+
+---
 
 ## Dragon Species
 * **Mimicrail** - [Jump To Document](https://github.com/CammiePone/Here-Be-Dragons/wiki/Mimicrail)
@@ -46,3 +50,5 @@ Within the pages of The Dracompendium lies every known detail about every dragon
 * **Abyssalmaw** - [Jump To Document](https://github.com/CammiePone/Here-Be-Dragons/wiki/Abyssalmaw)
   * Apex predators native to deep oceans, these leviathans are large enough to swallow most creatures whole.
   * Their maws are lined with dozens of teeth which they use to grind up their prey.
+
+---
