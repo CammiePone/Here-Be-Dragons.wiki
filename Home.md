@@ -16,7 +16,7 @@ Within the pages of The Dracompendium lies every known detail about every dragon
   * Dragons in this class include Abyssalmaws.
 
 ## Dragon Species
-* **Mimicrail**
+* **Mimicrail** - [Jump To Document](https://github.com/CammiePone/Here-Be-Dragons/wiki/Mimicrail)
   * Very difficult to spot and capture due to their ability to go transparent at will.
   * They are able to recreate other dragons' breath attacks, making them very dangerous.
 * **Blurfang**
