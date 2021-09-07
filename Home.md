@@ -8,7 +8,7 @@ Within the pages of The Book of Dragons lies every known detail about every drag
   * Dragons in this class include Mimicrails, Flightless Dragons, and Sandshark Dragons.
 * **Common**
   * The most common size for dragons, they can fly while carrying a human, but only in the final stages of growth.
-  * Dragons in this class include Firescales, Thunderquills, Screek, and Poison Dragons
+  * Dragons in this class include Firescales, Thunderquills, Screek, Poison Dragons, and Ender Dragons.
 * **Titan**
   * Very large dragons and hard to care for, capable of carrying humans in flight even in their adolescent years.
   * Dragons in this class include Tunnelwyrms and Ironfangs.
