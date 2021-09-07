@@ -23,7 +23,8 @@ Within the pages of The Dracompendium lies every known detail about every dragon
   * Very difficult to spot and capture due to their ability to go transparent at will.
   * They are able to recreate other dragons' breath attacks, making them very dangerous.
 * **Tunnelwyrm**
-  * (can dig underground, has strong bite, and flings rocks with his tail)
+  * Being cave-dwellers, their scales are pale and photosensitive, but despite this they are immune to even the scorching heat of Lava.
+  * They lack a breath attack, and instead use their incredibly powerful tails to dislodge and launch rocks at anything that threatens them.
 * **Thunderquill**
   * Migratory beasts that travel with storms, ensuring they always have lightning charges stored in their spines.
   * Their eggs require lightning to strike them in order to hatch, staying only as long as the storm stays.
@@ -40,7 +41,8 @@ Within the pages of The Dracompendium lies every known detail about every dragon
   * Apex predators native to deep oceans, these leviathans are large enough to swallow most creatures whole.
   * Their maws are lined with dozens of teeth which they use to grind up their prey.
 * **Poison Dragon**
-  * (spits poison, as well as causes it when he bites or slashes you)
+  * They hunt entire herds at a time, using their venom-laced saliva to take down multiple prey at once.
+  * The venom they produce is highly corrosive, and incredibly deadly if taken in too high a dose.
 * **Sandshark Dragon**
   * Ambush predators that drag their prey under the sand to suffocate it, allowing them to take down larger targets.
   * They are capable of flight, but only for short periods of time due to their small wings.
