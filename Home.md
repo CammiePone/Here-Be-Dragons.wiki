@@ -34,7 +34,8 @@ Within the pages of The Dracompendium lies every known detail about every dragon
   * They live around the base of mountains, away from Screeks that may otherwise attack them.
   * They boast the strongest bite of any dragon, able to bite clean-through stone and iron.
 * **Blurfang**
-  * (fast as fuck boiiiii. but no fly ;-;)
+  * Despite being flightless, they are very formidable due to their speed, pack hunting strategy, and rushdown tactics.
+  * They live in wide open environments, and hunt using their very sharp claws and teeth.
 * **Abyssalmaw**
   * Apex predators native to deep oceans, these leviathans are large enough to swallow most creatures whole.
   * Their maws are lined with dozens of teeth which they use to grind up their prey.
