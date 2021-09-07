@@ -12,3 +12,7 @@ Mimics other dragons' Breath Attacks
 Able to turn mostly invisible at will, only noticeable by a faint shimmer.
 
 ---
+
+## Behaviour
+
+---
