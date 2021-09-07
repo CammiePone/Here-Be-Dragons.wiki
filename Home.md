@@ -17,13 +17,30 @@ Within the pages of The Book of Dragons lies every known detail about every drag
   * Dragons in this class include Swimmy Dragons.
 
 ## List of Dragons (names are WIP)
-* Firescale (he breathe fire and do a bite)
-* Mimicrail (can mimic other dragon's abilities and go shimmery invisible)
-* Tunnelwyrm (can dig underground, has strong bite, and flings rocks with his tail)
-* Thunderquill (migratory and only shows up near mountains in storms. Absorbs lightning and shoots it right back out)
-* Screek (has a very loud voice)
-* Ironfang (has a really strong bite and claws, doesn't have a breath attack)
-* Blurfang (fast as fuck boiiiii. but no fly ;-;)
-* Swimmy Dragon (he swim fast and has a big mouth to succ you in if you're in the water)
-* Poison Dragon (spits poison, as well as causes it when he bites or slashes you)
-* Sandshark Dragon (swims in sand and will drag you down into it to kill you)
+* **Firescale**
+  * The figurehead of Dragonkind, Firescales are versatile in most situations due to their generalist physiology.
+  * They are able to produce extremely hot acetylene-based flames from the back of its throat.
+* **Mimicrail**
+  * Very difficult to spot and capture due to their ability to go transparent at will.
+  * They are able to recreate other dragons' breath attacks, making them very dangerous.
+* **Tunnelwyrm**
+  * (can dig underground, has strong bite, and flings rocks with his tail)
+* **Thunderquill**
+  * Migratory beasts that travel with storms, ensuring they always have lightning charges stored in their spines.
+  * Their eggs require lightning to strike them in order to hatch, staying only as long as the storm stays.
+* **Screek**
+  * Territorial mountain-dwellers who blend in with the snow, looking for an unsuspecting meal.
+  * Uses their screech to disorient their prey when they get close to a cliff, but will bite prey if there isn't a cliff.
+* **Ironfang**
+  * They live around the base of mountains, away from Screeks that may otherwise attack them.
+  * They boast the strongest bite of any dragon, able to bite clean-through stone and iron.
+* **Blurfang**
+  * (fast as fuck boiiiii. but no fly ;-;)
+* **Swimmy Dragon**
+  * Apex predators native to deep oceans, these leviathans are large enough to swallow most creatures whole.
+  * Their maws are lined with dozens of teeth which they use to grind up their prey.
+* **Poison Dragon**
+  * (spits poison, as well as causes it when he bites or slashes you)
+* **Sandshark Dragon**
+  * Ambush predators that drag their prey under the sand to suffocate it, allowing them to take down larger targets.
+  * They are capable of flight, but only for short periods of time due to their small wings.
