@@ -2,6 +2,12 @@
 
 Within the pages of The Book of Dragons lies every known detail about every dragon you may come across in your travels; their weaknesses, their abilities, their behaviour, and even their mating rituals.
 
+## Dragon Classes
+* **Pygmy**    - the smallest of dragons, these guys are too small to carry a human in flight, even at the final growth stage
+* **Common**   - the most common size for dragons, they can fly while carrying a human, but only in the final stages of growth
+* **Titan**    - very large dragons and hard to care for, capable of carrying humans in flight even in their adolescent years
+* **Behemoth** - the largest of dragons, they are too large to fly, or even walk, with only one dragon known to be in this class
+
 ## List of Dragons (names are WIP)
 * Firescale (he breathe fire and do a bite)
 * Mimicrail (can mimic other dragon's abilities and go shimmery invisible)
