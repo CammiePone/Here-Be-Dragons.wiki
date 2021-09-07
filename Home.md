@@ -5,7 +5,7 @@ Within the pages of The Book of Dragons lies every known detail about every drag
 ## Dragon Classes
 * **Pygmy**
   * The smallest of dragons, these guys are too small to carry a human in flight, even at the final growth stage.
-  * Dragons in this class include Mimicrails, Flightless Dragons, and Sandshark Dragons.
+  * Dragons in this class include Mimicrails, Blurfangs, and Sandshark Dragons.
 * **Common**
   * The most common size for dragons, they can fly while carrying a human, but only in the final stages of growth.
   * Dragons in this class include Firescales, Thunderquills, Screek, Poison Dragons, and Ender Dragons.
@@ -23,7 +23,7 @@ Within the pages of The Book of Dragons lies every known detail about every drag
 * Thunderquill (migratory and only shows up near mountains in storms. Absorbs lightning and shoots it right back out)
 * Screek (has a very loud voice)
 * Ironfang (has a really strong bite and claws, doesn't have a breath attack)
-* Flightless Dragon (fast as fuck boiiiii. but no fly ;-;)
+* Blurfang (fast as fuck boiiiii. but no fly ;-;)
 * Swimmy Dragon (he swim fast and has a big mouth to succ you in if you're in the water)
 * Poison Dragon (spits poison, as well as causes it when he bites or slashes you)
 * Sandshark Dragon (swims in sand and will drag you down into it to kill you)
