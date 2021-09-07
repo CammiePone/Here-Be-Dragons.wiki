@@ -15,14 +15,14 @@ Within the pages of The Dracompendium lies every known detail about every dragon
   * The largest of dragons, they are too large to fly, and there is only one dragon known to be in this class.
   * Dragons in this class include Abyssalmaws.
 
-## List of Dragons (names are WIP)
+## Dragon Species
 * **Mimicrail**
   * Very difficult to spot and capture due to their ability to go transparent at will.
   * They are able to recreate other dragons' breath attacks, making them very dangerous.
 * **Blurfang**
   * Despite being flightless, they are very formidable due to their speed, pack hunting strategy, and rushdown tactics.
   * They live in wide open environments, and hunt using their very sharp claws and teeth.
-* **Sandshark Dragon**
+* **Sandshark Dragon (temp name)**
   * Ambush predators that drag their prey under the sand to suffocate it, allowing them to take down larger targets.
   * They are capable of flight, but only for short periods of time due to their small wings.
 * **Firescale**
@@ -34,7 +34,7 @@ Within the pages of The Dracompendium lies every known detail about every dragon
 * **Screek**
   * Territorial mountain-dwellers who blend in with the snow, looking for an unsuspecting meal.
   * Uses their screech to disorient their prey when they get close to a cliff, but will bite prey if there isn't a cliff.
-* **Poison Dragon**
+* **Poison Dragon (temp name)**
   * They hunt entire herds at a time, using their venom-laced saliva to take down multiple prey at once.
   * The venom they produce is highly corrosive, and incredibly deadly if taken in too high a dose.
 * **Tunnelwyrm**
