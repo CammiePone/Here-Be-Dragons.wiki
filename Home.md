@@ -26,7 +26,7 @@ Within the pages of The Dracompendium lies every known detail about every dragon
 * **Blurfang** - [Jump To Document](https://github.com/CammiePone/Here-Be-Dragons/wiki/Blurfang)
   * Despite being flightless, they are very formidable due to their speed, pack hunting strategy, and rushdown tactics.
   * They live in wide open environments, and hunt using their very sharp claws and teeth.
-* **Sandshark Dragon (temp name)** - [Jump To Document](https://github.com/CammiePone/Here-Be-Dragons/wiki/Sandshark)
+* **Dunediver** - [Jump To Document](https://github.com/CammiePone/Here-Be-Dragons/wiki/Dunediver)
   * Ambush predators that drag their prey under the sand to suffocate it, allowing them to take down larger targets.
   * They are capable of flight, but only for short periods of time due to their small wings.
 * **Firescale** - [Jump To Document](https://github.com/CammiePone/Here-Be-Dragons/wiki/Firescale)
