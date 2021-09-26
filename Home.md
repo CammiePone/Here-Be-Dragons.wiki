@@ -38,7 +38,7 @@ Within the pages of The Dracompendium lies every known detail about every dragon
 * **Screek** - [Jump To Document](https://github.com/CammiePone/Here-Be-Dragons/wiki/Screek)
   * Territorial mountain-dwellers who blend in with the snow, looking for an unsuspecting meal.
   * Uses their screech to disorient their prey when they get close to a cliff, but will bite prey if there isn't a cliff.
-* **Poison Dragon (temp name)** - [Jump To Document](https://github.com/CammiePone/Here-Be-Dragons/wiki/Poison)
+* **Causticlaw** - [Jump To Document](https://github.com/CammiePone/Here-Be-Dragons/wiki/Poison)
   * They hunt entire herds at a time, using their venom-laced saliva to take down multiple prey at once.
   * The venom they produce is highly corrosive, and incredibly deadly if taken in too high a dose.
 * **Tunnelwyrm** - [Jump To Document](https://github.com/CammiePone/Here-Be-Dragons/wiki/Tunnelwyrm)
