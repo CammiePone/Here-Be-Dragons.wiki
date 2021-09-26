@@ -6,10 +6,10 @@ Within the pages of The Dracompendium lies every known detail about every dragon
 ## Dragon Classes
 * **Pygmy**
   * The smallest of dragons, these guys are too small to carry a human in flight, even at the final growth stage.
-  * Dragons in this class include Mimicrails, Blurfangs, and Sandshark Dragons.
+  * Dragons in this class include Mimicrails, Blurfangs, and Dunedivers.
 * **Common**
   * The most common size for dragons, they can fly while carrying a human, but only in the final stages of growth.
-  * Dragons in this class include Firescales, Thunderquills, Screek, Poison Dragons, and Ender Dragons.
+  * Dragons in this class include Firescales, Thunderquills, Screek, Causticlaws, and Ender Dragons.
 * **Titan**
   * Very large dragons and hard to care for, capable of carrying humans in flight even in their adolescent years.
   * Dragons in this class include Tunnelwyrms and Ironfangs.
